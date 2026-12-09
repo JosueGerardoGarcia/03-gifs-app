@@ -1,0 +1,22 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`SearchBar > Should render searchbar correctly 1`] = `
+<div>
+  <div
+    class="search-container"
+  >
+    <input
+      id=""
+      name=""
+      placeholder="Buscar"
+      type="text"
+      value=""
+    />
+    <button>
+      Buscar
+    </button>
+  </div>
+</div>
+`;
+
+exports[`SearchBar > Should render searchbar to snapshot 1`] = `[Function]`;
